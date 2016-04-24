@@ -1,6 +1,6 @@
 ## jQuery
 
-Version 1.12.3
+we don't explicitly include jQuery yet, because it's an integral part of PrimeFaces.
 
 ## jQuery-UI
 
